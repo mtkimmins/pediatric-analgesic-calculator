@@ -89,10 +89,7 @@ const els = {
   printProductStrength: document.getElementById('printProductStrength'),
   printProductAge: document.getElementById('printProductAge'),
   printWeight: document.getElementById('printWeight'),
-  printDose: document.getElementById('printDose'),
   printSig: document.getElementById('printSig'),
-  printDailyMax: document.getElementById('printDailyMax'),
-  printRange: document.getElementById('printRange'),
   printWarning: document.getElementById('printWarning'),
 };
 
@@ -210,10 +207,7 @@ function calculate() {
     els.printProductAge.textContent = info.age;
     els.printDate.textContent = new Date().toLocaleDateString('en-CA', { dateStyle: 'long' });
     els.printWeight.textContent = `${roundTo(safeKg, 2).toFixed(2)} kg`;
-    els.printDose.textContent = `${String(roundedDose)} mL (${roundedDose * strength} mg)`;
     els.printSig.textContent = els.sig.textContent;
-    els.printDailyMax.textContent = `${lowestDailyLimitMg} mg (${lowestDailyLimitMl} mL) \u2014 do not exceed ${lowestDailyLimitDoses} doses per day`;
-    els.printRange.textContent = `${roundTo(mgMin, 2)} to ${roundTo(mgMax, 2)} mg (${roundTo(mlMin, 2)} to ${roundTo(mlMax, 2)} mL)`;
     els.printWarning.textContent = warningMessage;
     els.printWarning.classList.toggle('hidden', warningMessage === '');
   }

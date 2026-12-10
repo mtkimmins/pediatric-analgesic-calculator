@@ -13,7 +13,7 @@ This repository contains a browser-based calculator converted from a spreadsheet
   - Rounded mL dose (nearest whole mL)
   - Daily maximum mg and mL
   - SIG text
-- Print button (enabled once a valid weight is entered): prints a parent handout only — the selected product with its manufacturer packshot, active ingredient and strength, weight, rounded dose, SIG, daily maximum, and any warning. On-screen inputs, results cards and reference tables are hidden in print.
+- Print button (enabled once a valid weight is entered): prints a parent handout only — the selected product with its manufacturer packshot, active ingredient and strength, weight, instructions, and any warning. On-screen inputs, results cards and reference tables are hidden in print.
 
 ## Product photos on the printout
 
