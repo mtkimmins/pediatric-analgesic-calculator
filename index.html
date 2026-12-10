@@ -73,6 +73,41 @@
           <p><strong>Maximum daily dose:</strong> <span id="mgDailyMax">-</span></p>
           <p><strong>SIG:</strong> <span id="sig">-</span></p>
         </div>
+        <button id="printButton" type="button" class="print-button" disabled>Print result</button>
+        <p class="hint" id="printHint">Enter a weight above to enable printing.</p>
+      </section>
+
+      <section id="printSheet" class="print-sheet" aria-label="Printable result" hidden>
+        <header class="print-header">
+          <h2>Pediatric Oral Analgesic Calculator</h2>
+          <p>Parent handout &mdash; <span id="printDate">-</span></p>
+        </header>
+
+        <div class="print-product">
+          <img id="printProductImg" src="" alt="" />
+          <div>
+            <p class="print-eyebrow">Product &mdash; check the bottle matches this</p>
+            <p class="print-product-name" id="printProductName">-</p>
+            <p class="print-product-strength" id="printProductStrength">-</p>
+            <p class="print-product-age" id="printProductAge">-</p>
+            <p class="print-product-note">Flavour in the photo may vary. Check the strength on your bottle&rsquo;s label &mdash; it must match the strength above.</p>
+          </div>
+        </div>
+
+        <table class="print-table">
+          <tbody>
+            <tr><th scope="row">Weight</th><td id="printWeight">-</td></tr>
+            <tr><th scope="row">Give</th><td id="printDose">-</td></tr>
+            <tr><th scope="row">How often</th><td id="printSig">-</td></tr>
+            <tr><th scope="row">Maximum per day</th><td id="printDailyMax">-</td></tr>
+            <tr><th scope="row">Dose range</th><td id="printRange">-</td></tr>
+          </tbody>
+        </table>
+
+        <p id="printWarning" class="print-warning hidden"></p>
+
+        <p class="print-disclaimer">A healthcare professional must verify these values before drug administration. If pain lasts more than 5 days or fever more than 3 days despite this medicine, seek a physician. Children older than 12 may use adult dosing.</p>
+        <p class="print-source">Dosing reference: LexiDrug, March 2026. Product photos: manufacturer packshots from tylenol.ca (Kenvue) and advil.ca (Haleon), used for identification only. Always read and follow the label on your bottle.</p>
       </section>
 
       <section class="card warning">
@@ -92,7 +127,8 @@
       <p>UI/UX layout and design developed with OpenAI's Codex</p>
       <p>By use of this tool the user accepts liability for all subsequent outcomes. A healthcare professional must verify these values before drug administration. Professionals should use their own critical judgement and seek appropriate tools.</p>
       <a href="https://forms.gle/ZmJ32H9hhAAH6zD29">Share Feedback</a>
-      <p>Version: 1.2</p>
+      <p>Product photos on the printout are manufacturer packshots from tylenol.ca and advil.ca, used for identification only. Flavour may vary; strength on the label must match.</p>
+      <p>Version: 1.3</p>
     </footer>
     <script src="app.js"></script>
   </body>
